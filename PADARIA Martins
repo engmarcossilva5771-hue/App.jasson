@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Padaria Martins",
+    "slug": "padaria-martins",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#4A1F14"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}
